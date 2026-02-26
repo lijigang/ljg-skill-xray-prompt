@@ -1,0 +1,7 @@
+{
+  "name": "ljg-xray-prompt",
+  "description": "Deconstructs prompts using the Universal Gravity Formula (Ω = A + M · V) with retro-styled ASCII topology visualization",
+  "author": {
+    "name": "lijigang"
+  }
+}

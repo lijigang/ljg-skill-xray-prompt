@@ -1,0 +1,18 @@
+{
+  "name": "ljg-xray-prompt",
+  "description": "Prompt anatomy analyzer with ASCII topology visualization",
+  "owner": {
+    "name": "lijigang"
+  },
+  "metadata": {
+    "description": "Deconstructs any prompt using the Universal Gravity Formula (Ω = A + M · V). Extracts Persona (Anchor), Intent (Vector), and Logic (Matrix), then renders a retro-styled HTML page with high-fidelity ASCII topology art.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ljg-xray-prompt",
+      "source": "./",
+      "description": "Analyze and visualize the internal structure of any prompt"
+    }
+  ]
+}
